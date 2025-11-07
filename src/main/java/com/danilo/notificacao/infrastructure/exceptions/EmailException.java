@@ -1,7 +1,5 @@
 package com.danilo.notificacao.infrastructure.exceptions;
 
-import com.danilo.notificacao.business.EmailService;
-
 public class EmailException extends RuntimeException{
 
     public EmailException(String mensagem){
